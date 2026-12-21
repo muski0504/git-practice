@@ -1,3 +1,3 @@
-Title: Team Page
+Title: Our Team
 Colour: green
-Font: Arial
+Font: Helvetica
