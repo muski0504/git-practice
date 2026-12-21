@@ -1,3 +1,3 @@
-Title: Team Page
-font: helvetica
-Font: Arial
+Title: Our Team
+Colour: white
+Font: Helvetica
